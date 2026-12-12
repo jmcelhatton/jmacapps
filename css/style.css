@@ -325,3 +325,10 @@ details p { margin-top: 10px; }
 .person p + p { margin-top: 12px; }
 .contact-card .addr { overflow-wrap: anywhere; }
 @media (max-width: 980px) { .maker { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- app story ---------- */
+.story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 64px); align-items: start; padding: clamp(28px, 5vw, 56px); border-radius: 36px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--app); }
+.story h2 { font-size: clamp(30px, 3.6vw, 44px); font-weight: 800; margin-top: 14px; }
+.story-copy { display: flex; flex-direction: column; gap: 14px; color: #C9CFDA; font-size: 18px; max-width: 36em; }
+.story-by { color: var(--faint); font-size: 15px; font-weight: 600; }
+@media (max-width: 860px) { .story { grid-template-columns: minmax(0, 1fr); } }
