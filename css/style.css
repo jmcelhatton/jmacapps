@@ -313,6 +313,9 @@ details p { margin-top: 10px; }
 .demo { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(28px, 6vw, 80px); align-items: center; padding: clamp(24px, 5vw, 56px); border-radius: 36px; background: color-mix(in oklab, var(--app) 8%, var(--bg)); border: 1px solid color-mix(in oklab, var(--app) 26%, var(--bg)); }
 .demo-frame { filter: drop-shadow(0 30px 50px rgba(0,0,0,.55)); }
 .demo-video { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 694 / 1440; border-radius: 15% / 7.2%; background: #000; }
+.demo-wide { grid-template-columns: minmax(0, 1fr); }
+.demo-wide .demo-video { aspect-ratio: 16 / 9; border-radius: 14px; }
+.demo-wide .demo-frame { max-width: none; }
 .demo-copy { display: flex; flex-direction: column; gap: 16px; }
 .demo-copy h2 { font-size: clamp(30px, 3.6vw, 46px); font-weight: 800; }
 @media (max-width: 760px) {
